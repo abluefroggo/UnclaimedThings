@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dou844cgpak4s"]
+
+[ext_resource type="Texture2D" uid="uid://fffgcyv5pclb" path="res://assets/backgroundrough.png" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://cbw8ci6jm2pvw" path="res://scripts/items/item.gd" id="2_sugp2"]
+[ext_resource type="Resource" uid="uid://bg2bla6u0o3gf" path="res://resources/items/wallet.tres" id="3_sugp2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4n3w"]
+size = Vector2(194, 150)
+
+[node name="main" type="Node2D" unique_id=1251351622]
+
+[node name="background" type="Sprite2D" parent="." unique_id=1184650841]
+position = Vector2(957, 543)
+texture = ExtResource("1_o5qli")
+
+[node name="item" type="Area2D" parent="." unique_id=949707667]
+position = Vector2(959, 714)
+monitoring = false
+script = ExtResource("2_sugp2")
+item_data = ExtResource("3_sugp2")
+
+[node name="sprite" type="Sprite2D" parent="item" unique_id=1791004445]
+scale = Vector2(0.1222222, 0.1222222)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="item" unique_id=2024037044]
+shape = SubResource("RectangleShape2D_e4n3w")
